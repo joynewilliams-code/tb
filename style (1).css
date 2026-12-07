@@ -1,0 +1,28 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:#0c1620;overflow:hidden}
+body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+
+/* ---------- DESKTOP : canevas fixe 1672 x 941, mis à l'échelle par script.js ---------- */
+.stage{position:absolute;left:50%;top:50%;width:1672px;height:941px;transform-origin:0 0;overflow:hidden;background:#0c1620;color:#fff}
+.plate{position:absolute;inset:0;width:100%;height:100%;display:block;will-change:transform}
+.scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(6,10,18,.18) 0%,rgba(6,10,18,0) 50%)}
+.abs{position:absolute;display:block}
+.px{position:absolute}
+img.abs{height:auto}
+.t{white-space:nowrap;line-height:1;text-decoration:none;color:#fff}
+.serif{font-family:"Cormorant Garamond",Garamond,"Times New Roman",serif;font-weight:500;text-shadow:0 1px 14px rgba(0,0,0,.28)}
+.sans{font-family:Inter,system-ui,sans-serif;font-weight:400;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.small,.eyebrow{font-weight:500}
+.ital{font-style:italic;font-weight:500}
+.mask{display:block;overflow:hidden;padding:.1em .04em}
+.inner{display:block}
+.btn{position:absolute;display:block;border:1.5px solid #fff;text-decoration:none;background:rgba(8,20,36,.18)}
+.btn .abs{position:absolute}
+.arrow{position:absolute;width:22px;height:15px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+html.js [data-a]{opacity:0}
+html.js [data-a="t"]{opacity:1}
+
+@media (prefers-reduced-motion:reduce){html.js [data-a]{opacity:1}}
+.hb{position:absolute;left:0;right:0;height:2.5px;background:#fff;display:block}
+.navl{font-weight:500}
+.stat{font-weight:500}
